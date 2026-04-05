@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The story of Sahni Bakery — Patiala's finest since 1947. Three generations of craft, quality, and love." />
+  <title>Our Story — Sahni Bakery Patiala</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .about-hero {
+      background: linear-gradient(135deg, var(--charcoal) 0%, #1a0d05 100%);
+      padding: 160px 0 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .about-hero::before {
+      content:'';
+      position:absolute;inset:0;
+      background: radial-gradient(ellipse 80% 60% at 50% 80%, rgba(201,168,76,0.1) 0%, transparent 60%);
+    }
+    .about-hero h1 { color: var(--cream); position:relative;z-index:1; margin-bottom:16px; }
+    .about-hero p  { color:rgba(251,246,238,0.55);font-size:16px;position:relative;z-index:1; }
+
+    .timeline { position:relative; padding:40px 0; }
+    .timeline::before {
+      content:''; position:absolute;
+      left:50%; top:0; bottom:0; width:2px;
+      background:linear-gradient(to bottom, transparent, var(--gold), var(--gold), transparent);
+      transform:translateX(-50%);
+    }
+    .timeline-item {
+      display:flex; gap:60px; align-items:center;
+      margin-bottom:80px; position:relative;
+    }
+    .timeline-item:nth-child(even) { flex-direction:row-reverse; }
+    .timeline-item::before {
+      content:''; position:absolute;
+      left:50%; top:50%; transform:translate(-50%,-50%);
+      width:16px; height:16px; border-radius:50%;
+      background:var(--gold); border:3px solid var(--cream);
+      box-shadow:0 0 0 4px rgba(201,168,76,0.3);
+      z-index:1;
+    }
+    .timeline-content { flex:1; }
+    .timeline-img { flex:1; }
+    .timeline-year {
+      font-family:var(--font-display); font-size:56px; font-weight:900;
+      color:var(--gold); opacity:0.2; line-height:1; margin-bottom:-8px;
+    }
+    .timeline-content h3 { font-family:var(--font-display); font-size:26px; color:var(--brown); margin-bottom:12px; }
+    .timeline-content p  { font-size:15px; color:var(--warm-gray); line-height:1.7; }
+    .timeline-img img { width:100%; height:280px; object-fit:cover; border-radius:var(--radius-lg); box-shadow:var(--shadow-warm); }
+
+    .values-grid {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:52px;
+    }
+    .value-block { text-align:center; padding:40px 24px; }
+    .value-icon { font-size:48px; margin-bottom:20px; display:block; }
+    .value-block h3 { font-family:var(--font-display); font-size:20px; color:var(--brown); margin-bottom:12px; }
+    .value-block p  { font-size:14px; color:var(--warm-gray); line-height:1.65; }
+
+    @media(max-width:768px){
+      .timeline::before{ left:20px; }
+      .timeline-item, .timeline-item:nth-child(even){ flex-direction:column; gap:24px; padding-left:48px; }
+      .timeline-item::before{ left:20px; top:8px; transform:translateX(-50%); }
+      .timeline-img{ display:none; }
+      .values-grid{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="lightbox"><span class="lightbox-close">&times;</span><img class="lightbox-img" src="" alt="" /></div>
+<nav class="mobile-nav">
+  <span class="mobile-nav-close">&times;</span>
+  <a href="../index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="about.html">Our Story</a>
+  <a href="../index.html#contact">Order Now</a>
+</nav>
+
+<header class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <span class="name" style="color:var(--brown);">Sahni Bakery</span>
+      <span class="since">Est. 1947 · Lahori Gate, Patiala</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="about.html" class="active">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="../index.html#gallery">Gallery</a>
+      <a href="../index.html#contact">Order</a>
+    </nav>
+    <a href="https://wa.me/919915120088?text=Hi!" target="_blank" rel="noopener" class="btn btn-gold nav-cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order Now
+    </a>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="about-hero">
+  <div class="container">
+    <div class="section-tag" style="justify-content:center;">
+      <span class="gold-line"></span>
+      <span class="label">Our Legacy</span>
+      <span class="gold-line"></span>
+    </div>
+    <h1 class="display-lg">A Story Baked in Love</h1>
+    <p>Three generations. Seven decades. One unwavering commitment to quality.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="grid-2" style="margin-bottom:80px;">
+      <div class="reveal-left">
+        <div class="section-tag"><span class="gold-line"></span><span class="label">Who We Are</span></div>
+        <h2 class="display-md" style="color:var(--brown);margin-bottom:24px;">Patiala's Most Trusted Bakery Since 1947</h2>
+        <p class="body-lg" style="margin-bottom:20px;">Sahni Bakery was founded at Lahori Gate, Patiala in 1947 — the same year India gained independence. While a new nation was being built around us, our founders were laying the foundation of something equally enduring: a legacy of craft, quality, and community.</p>
+        <p class="body-md" style="margin-bottom:20px;">What started as a small neighbourhood bakery has grown, over three generations, into one of Punjab's most recognized and trusted names. But through every decade of growth, the core philosophy has never changed: only the finest ingredients, only handcrafted methods, only products we'd be proud to serve our own families.</p>
+        <p class="body-md">Today, Sahni Bakery serves thousands of families across Patiala, Nabha, and Rajpura — for birthdays, weddings, Diwali, Lohri, Eid, and every moment in between. Every cake we make carries 77 years of perfected craft.</p>
+      </div>
+      <div class="reveal-right">
+        <div style="height:500px;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-deep);position:relative;">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80" alt="Sahni Bakery kitchen" style="width:100%;height:100%;object-fit:cover;" />
+          <div style="position:absolute;bottom:24px;left:24px;right:24px;background:rgba(28,20,16,0.85);backdrop-filter:blur(10px);border-radius:var(--radius-md);padding:20px;border:1px solid rgba(201,168,76,0.2);">
+            <div style="font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--cream);margin-bottom:6px;">Handcrafted Since 1947</div>
+            <div style="font-size:13px;color:var(--gold);">Three generations of master bakers · Lahori Gate, Patiala</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="text-center reveal" style="margin-bottom:60px;">
+      <div class="section-tag" style="justify-content:center;"><span class="gold-line"></span><span class="label">Our Journey</span><span class="gold-line"></span></div>
+      <h2 class="display-md" style="color:var(--brown);">Seven Decades of Craft</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <div class="timeline-year">1947</div>
+          <h3>The Beginning</h3>
+          <p>Sahni Bakery opens its doors at Lahori Gate, Patiala. A small shop, a simple dream, and a commitment to quality that would define seven decades of baking.</p>
+        </div>
+        <div class="timeline-img">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=500&q=80" alt="1947 bakery" loading="lazy" />
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <div class="timeline-year">1970s</div>
+          <h3>The Desi Ghee Revolution</h3>
+          <p>We introduced our now-iconic Desi Ghee Atta Biscuits — made from an original family recipe using pure desi ghee. Patiala fell in love. They've never left the menu.</p>
+        </div>
+        <div class="timeline-img">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=80" alt="Biscuits" loading="lazy" />
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <div class="timeline-year">1990s</div>
+          <h3>Celebration Cakes Take Centre Stage</h3>
+          <p>As Patiala grew, so did its appetite for celebration. Sahni Bakery became the go-to destination for birthday, anniversary, and wedding cakes — a tradition that continues today.</p>
+        </div>
+        <div class="timeline-img">
+          <img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=500&q=80" alt="Celebration cakes" loading="lazy" />
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-content">
+          <div class="timeline-year">Today</div>
+          <h3>A Legacy Reimagined</h3>
+          <p>Three generations later, Sahni Bakery serves thousands across Patiala, Nabha, and Rajpura. Same recipes, same love, same commitment — now with same-day delivery and WhatsApp ordering.</p>
+        </div>
+        <div class="timeline-img">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Today" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Values -->
+    <div class="section--cream" style="border-radius:var(--radius-xl);padding:60px 40px;margin-top:60px;">
+      <div class="text-center reveal">
+        <div class="section-tag" style="justify-content:center;"><span class="gold-line"></span><span class="label">Our Values</span><span class="gold-line"></span></div>
+        <h2 class="display-md" style="color:var(--brown);">What We Stand For</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-block reveal delay-1">
+          <span class="value-icon">🌾</span>
+          <h3>Uncompromised Quality</h3>
+          <p>We use only the finest ingredients — pure desi ghee, fresh dairy, and premium chocolate. No shortcuts. No artificial preservatives. Ever.</p>
+        </div>
+        <div class="value-block reveal delay-2">
+          <span class="value-icon">🤲</span>
+          <h3>Handcrafted Tradition</h3>
+          <p>Every item is individually made by skilled hands. We believe the human touch creates a quality that machines simply cannot replicate.</p>
+        </div>
+        <div class="value-block reveal delay-3">
+          <span class="value-icon">❤️</span>
+          <h3>Community First</h3>
+          <p>We are Patiala's bakery — not a chain, not a franchise. We are your neighbours, your family's memory-makers, your celebration partners.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section contact-section">
+  <div class="container" style="text-align:center;">
+    <h2 class="display-md" style="color:var(--cream);margin-bottom:20px;">Become Part of Our Story</h2>
+    <p style="color:rgba(251,246,238,0.55);font-size:16px;margin-bottom:40px;max-width:440px;margin-left:auto;margin-right:auto;">Every order you place is another chapter in 77 years of shared celebrations. Let us make your next one unforgettable.</p>
+    <a href="https://wa.me/919915120088?text=Hi!%20I%20want%20to%20place%20an%20order%20at%20Sahni%20Bakery." target="_blank" rel="noopener" class="btn btn-gold" style="font-size:16px;padding:18px 48px;">
+      Order Now on WhatsApp →
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:28px;border-bottom:1px solid rgba(201,168,76,0.1);">
+      <div>
+        <div style="font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--cream);">Sahni Bakery</div>
+        <div style="font-size:11px;color:var(--gold);letter-spacing:0.2em;text-transform:uppercase;">The Original Since 1947 · Lahori Gate, Patiala</div>
+      </div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;">
+        <a href="../index.html" style="font-size:13px;color:rgba(251,246,238,0.45);">Home</a>
+        <a href="menu.html" style="font-size:13px;color:rgba(251,246,238,0.45);">Menu</a>
+        <a href="about.html" style="font-size:13px;color:var(--gold);">Our Story</a>
+        <a href="../index.html#contact" style="font-size:13px;color:rgba(251,246,238,0.45);">Order Now</a>
+      </div>
+    </div>
+    <div style="padding-top:24px;font-size:12px;color:rgba(251,246,238,0.25);text-align:center;">© 2024 Sahni Bakery, Patiala. All rights reserved.</div>
+  </div>
+</footer>
+
+<button class="back-top">↑</button>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sahni Bakery full menu — Custom cakes, pastries, biscuits, namkeens, and gift combos. Order online via WhatsApp." />
+  <title>Menu — Sahni Bakery Patiala</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .menu-hero {
+      background: linear-gradient(135deg, var(--brown) 0%, var(--charcoal) 100%);
+      padding: 160px 0 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .menu-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 50% at 50% 50%, rgba(201,168,76,0.1) 0%, transparent 70%);
+    }
+    .menu-hero h1 { color: var(--cream); position: relative; z-index: 1; margin-bottom: 16px; }
+    .menu-hero p  { color: rgba(251,246,238,0.55); font-size: 16px; position: relative; z-index: 1; }
+
+    .category-section { margin-bottom: 80px; }
+    .category-title {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 8px;
+    }
+    .category-desc { font-size: 14px; color: var(--warm-gray); margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--cream-dark); }
+
+    .menu-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(201,168,76,0.1);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .menu-item:hover { border-color: var(--gold); box-shadow: var(--shadow-card); transform: translateX(4px); }
+    .menu-item-img { width: 80px; height: 80px; border-radius: var(--radius-sm); overflow: hidden; flex-shrink: 0; }
+    .menu-item-img img { width: 100%; height: 100%; object-fit: cover; }
+    .menu-item-info { flex: 1; }
+    .menu-item-name { font-family: var(--font-display); font-size: 17px; font-weight: 600; color: var(--brown); margin-bottom: 4px; }
+    .menu-item-desc { font-size: 12px; color: var(--warm-gray); line-height: 1.5; margin-bottom: 10px; }
+    .menu-item-footer { display: flex; align-items: center; justify-content: space-between; }
+    .menu-item-price { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--brown); }
+    .menu-item-order {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--white);
+      background: #25D366;
+      padding: 6px 14px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .note-box {
+      background: var(--cream);
+      border-left: 4px solid var(--gold);
+      padding: 20px 24px;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      margin-bottom: 52px;
+    }
+    .note-box p { font-size: 14px; color: var(--warm-gray); line-height: 1.6; }
+    .note-box strong { color: var(--brown); }
+
+    @media (max-width: 640px) {
+      .menu-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div class="lightbox"><span class="lightbox-close">&times;</span><img class="lightbox-img" src="" alt="" /></div>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav">
+  <span class="mobile-nav-close">&times;</span>
+  <a href="../index.html">Home</a>
+  <a href="../index.html#story">Our Story</a>
+  <a href="menu.html">Menu</a>
+  <a href="../index.html#gallery">Gallery</a>
+  <a href="../index.html#contact">Order Now</a>
+</nav>
+
+<!-- NAVBAR -->
+<header class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <span class="name" style="color:var(--brown);">Sahni Bakery</span>
+      <span class="since">Est. 1947 · Lahori Gate, Patiala</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#story">Our Story</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="../index.html#gallery">Gallery</a>
+      <a href="../index.html#reviews">Reviews</a>
+    </nav>
+    <a href="https://wa.me/919915120088?text=Hi!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-gold nav-cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order Now
+    </a>
+    <button class="nav-hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="menu-hero">
+  <div class="container">
+    <div class="section-tag" style="justify-content:center;">
+      <span class="gold-line"></span>
+      <span class="label">Sahni Bakery</span>
+      <span class="gold-line"></span>
+    </div>
+    <h1 class="display-lg">Our Full Menu</h1>
+    <p>Handcrafted with the finest ingredients · Fresh daily · Order via WhatsApp in seconds</p>
+  </div>
+</div>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  <div class="urgency-track">
+    <span class="urgency-item"><span class="dot">●</span> Book 48hrs in advance for custom cakes</span>
+    <span class="urgency-item"><span class="dot">●</span> Free delivery · Patiala · Nabha · Rajpura</span>
+    <span class="urgency-item"><span class="dot">●</span> Call: +91 99151 20088</span>
+    <span class="urgency-item"><span class="dot">●</span> Book 48hrs in advance for custom cakes</span>
+    <span class="urgency-item"><span class="dot">●</span> Free delivery · Patiala · Nabha · Rajpura</span>
+    <span class="urgency-item"><span class="dot">●</span> Call: +91 99151 20088</span>
+  </div>
+</div>
+
+<!-- MENU CONTENT -->
+<section class="section">
+  <div class="container">
+
+    <div class="note-box">
+      <p><strong>How to order:</strong> Tap "Order" on any item to open a pre-filled WhatsApp message with your selection. Our team will confirm availability, discuss customisation, and finalize your order — usually within 10 minutes. Custom cakes require 48 hours advance notice. Minimum order for delivery: ₹500.</p>
+    </div>
+
+    <!-- CAKES -->
+    <div class="category-section reveal">
+      <div class="section-tag">
+        <span class="gold-line"></span>
+        <span class="label">Signature Cakes</span>
+      </div>
+      <h2 class="category-title">🎂 Cakes</h2>
+      <p class="category-desc">All cakes are made fresh to order. Minimum 48 hours advance booking. Available in 500g, 1kg, 1.5kg, 2kg. Custom designs welcome.</p>
+      <div class="menu-row">
+        <div class="menu-item" data-wa-product="Chocolate Indulgence Cake (1kg)" data-wa-price="₹1,800">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&q=70" alt="Chocolate cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chocolate Indulgence</div>
+            <div class="menu-item-desc">Dark chocolate layers, mirror glaze, gold leaf</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">₹1,800/kg</span>
+              <span class="menu-item-order">💬 Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Strawberry Dream Cake (1kg)" data-wa-price="₹1,600">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=200&q=70" alt="Strawberry cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Strawberry Dream</div>
+            <div class="menu-item-desc">Fresh strawberries, vanilla cream, white chocolate</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">₹1,600/kg</span>
+              <span class="menu-item-order">💬 Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Black Forest Cake (1kg)" data-wa-price="₹1,500">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=200&q=70" alt="Black forest cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Black Forest Classic</div>
+            <div class="menu-item-desc">Cherries, whipped cream, moist chocolate sponge</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">₹1,500/kg</span>
+              <span class="menu-item-order">💬 Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Red Velvet Cake (1kg)" data-wa-price="₹1,700">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1549572760-f6aeaf3b5d03?w=200&q=70" alt="Red velvet" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Red Velvet</div>
+            <div class="menu-item-desc">Classic cream cheese frosting, velvety layers</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">₹1,700/kg</span>
+              <span class="menu-item-order">💬 Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Pineapple Cream Cake (1kg)" data-wa-price="₹1,200">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=200&q=70" alt="Pineapple cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pineapple Cream</div>
+            <div class="menu-item-desc">Classic fresh pineapple, light whipped cream</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">₹1,200/kg</span>
+              <span class="menu-item-order">💬 Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Wedding Fondant Cake — custom pricing" data-wa-price="Custom">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=200&q=70" alt="Wedding cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Wedding / Fondant Cakes</div>
+            <div class="menu-item-desc">Multi-tier, custom fondant design — contact for pricing</div>
+            <div class="menu-item-footer">
+              <span class="menu-item-price">From ₹4,500</span>
+              <span class="menu-item-order">💬 Enquire</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PASTRIES -->
+    <div class="category-section reveal">
+      <div class="section-tag"><span class="gold-line"></span><span class="label">Freshly Baked</span></div>
+      <h2 class="category-title">🥐 Pastries & Desserts</h2>
+      <p class="category-desc">Baked fresh every morning. Best enjoyed the same day. Available for pickup or delivery.</p>
+      <div class="menu-row">
+        <div class="menu-item" data-wa-product="Butter Croissants (6 pcs)" data-wa-price="₹280">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=70" alt="Croissants" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Butter Croissants</div>
+            <div class="menu-item-desc">Flaky, golden, layered with pure butter</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹280 / 6 pcs</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Fresh Pastry (1 pc)" data-wa-price="₹80">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=200&q=70" alt="Pastry" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Fresh Pastry (Assorted)</div>
+            <div class="menu-item-desc">Daily selection — chocolate, vanilla, fruit</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹60–₹100 each</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Dry Cake (250g)" data-wa-price="₹150">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1530648831300-fd0e4ed6e4ac?w=200&q=70" alt="Dry cake" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Sahni's Dry Cake</div>
+            <div class="menu-item-desc">Classic rich dry cake — the original recipe since 1947</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹150 / 250g</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BISCUITS -->
+    <div class="category-section reveal">
+      <div class="section-tag"><span class="gold-line"></span><span class="label">The Originals</span></div>
+      <h2 class="category-title">🍪 Biscuits & Rusks</h2>
+      <p class="category-desc">Made with traditional recipes — pure desi ghee, whole wheat, no preservatives. The taste Patiala grew up on.</p>
+      <div class="menu-row">
+        <div class="menu-item" data-wa-product="Desi Ghee Atta Biscuits (500g)" data-wa-price="₹180">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=200&q=70" alt="Biscuits" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Desi Ghee Atta Biscuits</div>
+            <div class="menu-item-desc">The iconic Sahni original. Pure desi ghee, whole wheat.</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹180 / 500g</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Nankhatai (250g)" data-wa-price="₹120">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?w=200&q=70" alt="Nankhatai" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Nankhatai</div>
+            <div class="menu-item-desc">Traditional shortbread cookies with cardamom</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹120 / 250g</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Butter Rusks (300g)" data-wa-price="₹100">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=200&q=70" alt="Rusks" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Butter Rusks</div>
+            <div class="menu-item-desc">Crispy, buttery, perfect with chai</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹100 / 300g</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GIFTS -->
+    <div class="category-section reveal">
+      <div class="section-tag"><span class="gold-line"></span><span class="label">Curated Combos</span></div>
+      <h2 class="category-title">🎁 Gift Combos & Hampers</h2>
+      <p class="category-desc">Thoughtfully curated gift hampers for birthdays, anniversaries, festivals, and corporate gifting. Elegant packaging included.</p>
+      <div class="menu-row">
+        <div class="menu-item" data-wa-product="Classic Gift Combo (₹1000-2000 range)" data-wa-price="₹1,099">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=200&q=70" alt="Gift combo" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Classic Gift Combo</div>
+            <div class="menu-item-desc">Biscuits, dry cake, chocolates, festive packaging</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹1,099</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Premium Gift Hamper (₹2000-3000 range)" data-wa-price="₹2,299">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1481391243133-f96216dcb5d2?w=200&q=70" alt="Gift hamper" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Premium Gift Hamper</div>
+            <div class="menu-item-desc">Large curated hamper — cake, sweets, biscuits, gifts</div>
+            <div class="menu-item-footer"><span class="menu-item-price">₹2,299</span><span class="menu-item-order">💬 Order</span></div>
+          </div>
+        </div>
+        <div class="menu-item" data-wa-product="Corporate Gift Basket — custom order" data-wa-price="Custom">
+          <div class="menu-item-img"><img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=200&q=70" alt="Corporate gift" loading="lazy" /></div>
+          <div class="menu-item-info">
+            <div class="menu-item-name">Corporate Gifting</div>
+            <div class="menu-item-desc">Bulk orders, branded packaging — for offices & events</div>
+            <div class="menu-item-footer"><span class="menu-item-price">Custom Pricing</span><span class="menu-item-order">💬 Enquire</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align:center;padding:40px 0;">
+      <p class="body-lg" style="margin-bottom:24px;">Can't find what you're looking for? We do custom orders for any occasion.</p>
+      <a href="https://wa.me/919915120088?text=Hi!%20I%20have%20a%20custom%20order%20request%20for%20Sahni%20Bakery." target="_blank" rel="noopener" class="btn btn-gold" style="font-size:16px;padding:18px 48px;">
+        Chat With Us on WhatsApp →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:28px;border-bottom:1px solid rgba(201,168,76,0.1);">
+      <div>
+        <div style="font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--cream);">Sahni Bakery</div>
+        <div style="font-size:11px;color:var(--gold);letter-spacing:0.2em;text-transform:uppercase;">The Original Since 1947 · Lahori Gate, Patiala</div>
+      </div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;">
+        <a href="../index.html" style="font-size:13px;color:rgba(251,246,238,0.45);">Home</a>
+        <a href="menu.html" style="font-size:13px;color:var(--gold);">Menu</a>
+        <a href="../index.html#gallery" style="font-size:13px;color:rgba(251,246,238,0.45);">Gallery</a>
+        <a href="../index.html#contact" style="font-size:13px;color:rgba(251,246,238,0.45);">Order Now</a>
+      </div>
+    </div>
+    <div style="padding-top:24px;font-size:12px;color:rgba(251,246,238,0.25);text-align:center;">
+      © 2024 Sahni Bakery, Patiala. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<button class="back-top">↑</button>
+<script src="../js/main.js" defer></script>
+</body>
+</html>
